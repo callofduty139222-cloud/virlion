@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIRLION SECURITY</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #050505;
+  color: white;
+  font-family: monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.panel {
+  width: 100%;
+  max-width: 430px;
+  padding: 28px 16px;
+  background: #090909;
+  border: 1px solid #8b1717;
+  box-shadow: 0 0 30px #500000;
+  text-align: center;
+}
+
+h1 {
+  color: #ff2020;
+  font-size: 27px;
+}
+
+.message {
+  font-size: 21px;
+  line-height: 2;
+}
+
+.small {
+  color: #777;
+  font-size: 11px;
+  margin-top: 20px;
+}
+
+.brand {
+  color: #20d66b;
+  font-size: 35px;
+  letter-spacing: 5px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.line {
+  height: 1px;
+  background: #791818;
+  margin: 24px 0;
+}
+
+.blink {
+  animation: blink .7s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: .25; }
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="panel">
+
+<section id="one">
+<h1 class="blink">⚠ هشدار امنیتی ⚠</h1>
+<div class="line"></div>
+<div class="message">
+گوشی شما در اختیار CIA است
+</div>
+<div class="small">VIRLION SECURITY SYSTEM</div>
+</section>
+
+<section id="two" class="hidden">
+<h1 class="blink">FATAL ERROR</h1>
+<div class="line"></div>
+<div class="message">
+خطای بحرانی سیستم
+</div>
+<div class="small">SIMULATED SYSTEM FAILURE</div>
+</section>
+
+<section id="three" class="hidden">
+<h1>SYSTEM TERMINATED</h1>
+<div class="line"></div>
+<div class="message">
+منحل شده توسط سران CIA قفقاز
+</div>
+<div class="brand">VIRLION</div>
+<div class="small">SIMULATION COMPLETE</div>
+</section>
+
+</div>
+
+<script>
+setTimeout(() => {
+  document.getElementById("one").classList.add("hidden");
+  document.getElementById("two").classList.remove("hidden");
+}, 5000);
+
+setTimeout(() => {
+  document.getElementById("two").classList.add("hidden");
+  document.getElementById("three").classList.remove("hidden");
+}, 10000);
+</script>
+
+</body>
+</html>
+
+
